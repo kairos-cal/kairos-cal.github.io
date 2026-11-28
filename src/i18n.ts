@@ -10,7 +10,7 @@ export const operator = {
 };
 
 /** Last substantive change to the legal documents, shown on both. */
-export const legalUpdated = '2026-09-26';
+export const legalUpdated = '2026-11-28';
 
 const ui = {
   en: {
